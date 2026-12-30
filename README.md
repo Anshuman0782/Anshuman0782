@@ -6,7 +6,7 @@
 
 </div>
 
----
+
 
 <div align="center">
 
@@ -36,7 +36,7 @@ Tech Interests:
   - AI Infrastructure
 ```
 
----
+
 
 # 🧠 ABOUT ME
 
@@ -48,7 +48,7 @@ Tech Interests:
 > Passionate about software engineering + GenAI
 ```
 
----
+
 
 # 🚀 TECH STACK
 
@@ -58,7 +58,7 @@ Tech Interests:
 
 </div>
 
----
+
 
 # 🤖 AI / GENAI STACK
 
@@ -74,7 +74,6 @@ Tech Interests:
 
 </div>
 
----
 
 # 📊 LIVE GITHUB STATS
 
@@ -86,7 +85,7 @@ Tech Interests:
 
 </div>
 
----
+
 
 # 🧬 CONTRIBUTION GRAPH
 
@@ -96,7 +95,7 @@ Tech Interests:
 
 </div>
 
----
+
 
 # 🏆 GITHUB ACHIEVEMENTS
 
@@ -106,7 +105,7 @@ Tech Interests:
 
 </div>
 
----
+
 
 # 🔥 MOST USED LANGUAGES
 
@@ -116,7 +115,7 @@ Tech Interests:
 
 </div>
 
----
+
 
 # 🚀 FEATURED PROJECTS
 
@@ -155,7 +154,7 @@ Quantum cryptography simulation platform featuring:
 </tr>
 </table>
 
----
+
 
 # 💻 CURRENTLY LEARNING
 
@@ -180,7 +179,7 @@ me = AnshumanSarkar()
 print(me.mission())
 ```
 
----
+
 
 # 🐍 CONTRIBUTION SNAKE
 
@@ -202,7 +201,7 @@ print(me.mission())
 </picture>
 
 </div>
----
+
 
 # 🌐 CONNECT WITH ME
 
@@ -240,7 +239,7 @@ print(me.mission())
 
 </div>
 
----
+
 
 <div align="center">
 
